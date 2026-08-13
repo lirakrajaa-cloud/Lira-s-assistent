@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lira's Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header__identity">
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+            <line x1="12" y1="19" x2="12" y2="22" />
+          </svg>
+        </div>
+        <div class="header__text">
+          <h1 class="header__title">Lira's Assistant</h1>
+          <p class="header__status"><span class="status-dot"></span> Online — ready to help</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Messages -->
+    <main class="chat" id="chat" aria-live="polite">
+      <div class="message message--assistant">
+        <div class="message__avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+            <line x1="12" y1="19" x2="12" y2="22" />
+          </svg>
+        </div>
+        <div class="message__body">
+          <div class="message__bubble">
+            Hi, I'm Lira's Assistant. Ask me anything and I'll generate an answer for you.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Input -->
+    <footer class="composer">
+      <form class="composer__form" id="composerForm">
+        <input
+          type="text"
+          id="messageInput"
+          class="composer__input"
+          placeholder="Type your question…"
+          autocomplete="off"
+          aria-label="Type your question"
+        />
+        <button type="submit" class="composer__send" id="sendButton" aria-label="Ask">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13" />
+            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+          </svg>
+          <span>Ask</span>
+        </button>
+      </form>
+      <p class="composer__hint">Powered by Groq · llama-3.3-70b-versatile</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
